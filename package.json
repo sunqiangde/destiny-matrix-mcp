@@ -1,0 +1,30 @@
+{
+  "name": "destiny-matrix-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic 22 Major Arcana Destiny Matrix, 2027 Yearly Arcana, Karmic Tail, and Couple Compatibility MCP Server (zero LLM math hallucination).",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "destiny-matrix-mcp": "./index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "destiny-matrix",
+    "tarot",
+    "numerology",
+    "karmic-tail",
+    "arcana",
+    "compatibility",
+    "2027-arcana"
+  ],
+  "homepage": "https://www.humandestinymatrix.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sunqiangde/destiny-matrix-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
